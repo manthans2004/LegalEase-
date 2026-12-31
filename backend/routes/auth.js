@@ -7,7 +7,6 @@ const router = express.Router();
 // Register
 router.post('/register', async (req, res) => {
   try {
-    console.log('Register request received:', req.body);
     const { username, email, password } = req.body;
 
     // Check if user exists
